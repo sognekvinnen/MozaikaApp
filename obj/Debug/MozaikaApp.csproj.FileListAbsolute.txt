@@ -1,0 +1,11 @@
+H:\УП (Хисамутдинова)\MozaikaApp\bin\Debug\MozaikaApp.exe.config
+H:\УП (Хисамутдинова)\MozaikaApp\bin\Debug\MozaikaApp.exe
+H:\УП (Хисамутдинова)\MozaikaApp\bin\Debug\MozaikaApp.pdb
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.csproj.AssemblyReference.cache
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.LoginForm.resources
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.Properties.Resources.resources
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.csproj.GenerateResource.cache
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.csproj.CoreCompileInputs.cache
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.exe
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.pdb
+H:\УП (Хисамутдинова)\MozaikaApp\obj\Debug\MozaikaApp.MainForm.resources
